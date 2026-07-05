@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saja Husseini — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Sofia+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="logo">Portfolio</div>
+    <ul class="nav-links">
+      <li><button onclick="goToHomeSection('about')">About Me</button></li>
+      <li><button onclick="goToHomeSection('skills')">Skills</button></li>
+      <li><button onclick="goToHomeSection('projects')">Projects</button></li>
+      <li><button onclick="goToHomeSection('contact')">Contact</button></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ===================== HOME ===================== -->
+  <section class="page" id="page-home">
+    <div class="hero">
+      <div>
+        <h1>saja husseini</h1>
+        <p class="role">Designer</p>
+        <p class="tagline">Creating beautiful, intuitive experiences that blend creativity with purpose.</p>
+      </div>
+      <div class="hero-art">
+        <div class="circle c1"></div>
+        <div class="circle c2">SH</div>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="wrap" style="padding:0;">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <div class="about-photo"><img src="assets/profile.jpg" alt="Saja Husseini"></div>
+          <p>I'm a passionate designer who loves creating meaningful experiences and story-driven concepts. My field of study includes UI/UX design, graphic design, and fashion, allowing me to explore creativity across multiple disciplines. I enjoy expanding my creative horizons through different mediums and turning ideas into thoughtful visual experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="skills">
+      <div class="wrap" style="padding:0;">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card" onclick="goTo('uiux')" tabindex="0" role="button">
+            <div class="icon">💻</div>
+            <h3>UI/UX Design</h3>
+            <p>User research, wireframing, prototyping, and creating intuitive interfaces using Figma.</p>
+          </div>
+          <div class="skill-card" onclick="goTo('graphic')" tabindex="0" role="button">
+            <div class="icon">🎨</div>
+            <h3>Graphic Design</h3>
+            <p>Brand identity, illustrations, print design, and digital graphic design. Proficient in Adobe Photoshop and Adobe InDesign.</p>
+          </div>
+          <div class="skill-card" onclick="goTo('fashion')" tabindex="0" role="button">
+            <div class="icon">👗</div>
+            <h3>Fashion Design</h3>
+            <p>Textile design, pattern making, sketching, and bringing fashion concepts from idea to reality.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap" style="padding:0;">
+        <h2>Projects</h2>
+        <div class="carousel-wrap">
+          <button class="carousel-arrow" onclick="scrollCarousel(document.getElementById('home-carousel'), -1)" aria-label="Previous">‹</button>
+          <div class="carousel" id="home-carousel"></div>
+          <button class="carousel-arrow" onclick="scrollCarousel(document.getElementById('home-carousel'), 1)" aria-label="Next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="wrap" style="padding:0;">
+        <h2>Let's Connect</h2>
+        <div class="contact-card">
+          <p class="lead">Let's connect and bring ideas to life</p>
+          <p class="contact-line">✉️ <a href="mailto:saja632004@gmail.com">saja632004@gmail.com</a></p>
+          <p class="contact-line">📞 <a href="tel:0543697141">0543697141</a></p>
+        </div>
+      </div>
+    </section>
+  </section><!-- /page-home -->
+
+  <!-- ===================== GRAPHIC DESIGN ===================== -->
+  <section class="page" id="page-graphic">
+    <a class="back-link" onclick="goTo('home')">← Back to Portfolio</a>
+    <h1 class="page-title">Graphic Design</h1>
+    <div class="project-grid" id="graphic-grid"></div>
+    <div class="carousel-wrap" style="margin-top:32px;">
+      <button class="carousel-arrow" onclick="scrollCarousel(document.getElementById('graphic-carousel'), -1)" aria-label="Previous">‹</button>
+      <div class="carousel" id="graphic-carousel"></div>
+      <button class="carousel-arrow" onclick="scrollCarousel(document.getElementById('graphic-carousel'), 1)" aria-label="Next">›</button>
+    </div>
+    <div class="add-more">More projects coming soon — add new ones easily in projects.js</div>
+  </section>
+
+  <!-- ===================== FASHION DESIGN ===================== -->
+  <section class="page" id="page-fashion">
+    <a class="back-link" onclick="goTo('home')">← Back to Portfolio</a>
+    <h1 class="page-title">fashion design</h1>
+    <div class="project-grid" id="fashion-grid"></div>
+    <div class="add-more">More projects coming soon — add new ones easily in projects.js</div>
+  </section>
+
+  <!-- ===================== UIUX DESIGN ===================== -->
+  <section class="page" id="page-uiux">
+    <a class="back-link" onclick="goTo('home')">← Back to Portfolio</a>
+    <h1 class="page-title">UIUX design</h1>
+    <p class="eyebrow">Group Project</p>
+    <div class="project-grid" id="uiux-group-grid"></div>
+    <p class="eyebrow">Individual Project</p>
+    <div class="carousel-wrap">
+      <button class="carousel-arrow" onclick="scrollCarousel(document.getElementById('uiux-individual-carousel'), -1)" aria-label="Previous">‹</button>
+      <div class="carousel" id="uiux-individual-carousel"></div>
+      <button class="carousel-arrow" onclick="scrollCarousel(document.getElementById('uiux-individual-carousel'), 1)" aria-label="Next">›</button>
+    </div>
+    <div class="add-more">More projects coming soon — add new ones easily in projects.js</div>
+  </section>
+
+  <!-- ===================== ST. GEORGE DETAIL ===================== -->
+  <section class="page" id="page-stgeorge">
+    <a class="back-link" onclick="goTo('home')">← Back to Portfolio</a>
+    <h1 class="detail-title">Rebrand ST.GEORGE HOTEL</h1>
+    <div class="detail-layout">
+      <div class="detail-text">
+        <p>A complete brand identity system for St. George Hotel — built around a knight-on-horseback mark inspired by Jerusalem's architecture and history. The identity balances warmth and heritage with a modern, cosmopolitan feel.</p>
+        <h4>What's included</h4>
+        <ul>
+          <li>Primary &amp; secondary logo, with clear exclusion zones and incorrect-usage guidelines</li>
+          <li>Color palette — gold, cream and black, with tints &amp; shades</li>
+          <li>Bilingual typography system (Arabic &amp; English)</li>
+          <li>Patterns and iconography derived from the logo</li>
+          <li>Real-world brand applications: signage, packaging, tote bags, stationery</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag-pill">Branding</span>
+          <span class="tag-pill">Logo Design</span>
+        </div>
+      </div>
+      <div>
+        <img src="assets/stgeorge-logo.jpg" alt="ST.GEORGE logo" style="border-radius:14px; box-shadow:var(--shadow);">
+      </div>
+    </div>
+    <div class="simple-gallery">
+      <img src="assets/stgeorge-shots/s01.jpg" alt="ST.GEORGE brand book cover">
+      <img src="assets/stgeorge-shots/s05.jpg" alt="Brand story">
+      <img src="assets/stgeorge-shots/s12.jpg" alt="Primary color">
+      <img src="assets/stgeorge-shots/s20.jpg" alt="Typography">
+      <img src="assets/stgeorge-shots/s28.jpg" alt="Branding in action">
+      <img src="assets/stgeorge-shots/s35.jpg" alt="Applications">
+    </div>
+    <p class="detail-note">This is a curated selection from the full 36-page ST.GEORGE brand book — happy to add more pages if you'd like.</p>
+  </section>
+
+  <!-- ===================== GIS DETAIL ===================== -->
+  <section class="page" id="page-gis">
+    <a class="back-link" onclick="goTo('home')">← Back to Portfolio</a>
+    <h1 class="detail-title">GIS Academic Guidance System</h1>
+    <div class="detail-layout">
+      <div class="detail-text">
+        <h4>Problem</h4>
+        <p>Limited awareness and widespread misconceptions about the program led to low student interest and enrollment.</p>
+        <h4>Solution</h4>
+        <p>A mobile application designed to introduce the program, highlight its practical value, showcase career opportunities, and correct common misconceptions through an engaging user experience.</p>
+        <h4>Key Features</h4>
+        <ul>
+          <li>Program overview and academic vision</li>
+          <li>Career opportunities and success stories</li>
+          <li>Student projects and real-world applications</li>
+          <li>Study plan, tools, and software used</li>
+          <li>Interactive and user-friendly interface</li>
+        </ul>
+        <h4>Tools</h4>
+        <ul><li>Figma</li></ul>
+      </div>
+      <div class="phone-grid">
+        <img src="assets/gis-shots/shot1.jpg" alt="GIS app screen 1">
+        <img src="assets/gis-shots/shot2.jpg" alt="GIS app screen 2">
+        <img src="assets/gis-shots/shot3.jpg" alt="GIS app screen 3">
+        <img src="assets/gis-shots/shot4.jpg" alt="GIS app screen 4">
+        <img src="assets/gis-shots/shot5.jpg" alt="GIS app screen 5">
+        <img src="assets/gis-shots/shot6.jpg" alt="GIS app screen 6">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKYLY DETAIL ===================== -->
+  <section class="page" id="page-skyly">
+    <a class="back-link" onclick="goTo('home')">← Back to Portfolio</a>
+    <h1 class="detail-title">skyly</h1>
+    <div class="detail-layout">
+      <div class="detail-text">
+        <h4>Problem</h4>
+        <p>Users struggle to choose suitable outfits based on daily weather.</p>
+        <h4>Solution</h4>
+        <ul>
+          <li>Weather-based outfit suggestions</li>
+          <li>Personalized recommendations using the user's wardrobe</li>
+        </ul>
+        <h4>Key Features</h4>
+        <ul>
+          <li>Daily weather display</li>
+          <li>Outfit suggestions for each condition</li>
+          <li>Save favorite outfits</li>
+          <li>Upload personal clothing items</li>
+        </ul>
+        <h4>Tools</h4>
+        <ul><li>Figma</li></ul>
+      </div>
+      <div class="phone-grid">
+        <img src="assets/skyly-shots/shot3.jpg" alt="Skyly welcome screen">
+        <img src="assets/skyly-shots/shot4.jpg" alt="Skyly weather screen">
+        <img src="assets/skyly-shots/shot5.jpg" alt="Skyly weather screen light">
+        <img src="assets/skyly-shots/shot6.jpg" alt="Skyly wardrobe">
+        <img src="assets/skyly-shots/shot8.jpg" alt="Skyly settings">
+        <img src="assets/skyly-shots/shot9.jpg" alt="Skyly recommended clothing">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PATTERNS OF THE LAND DETAIL ===================== -->
+  <section class="page" id="page-patterns">
+    <a class="back-link" onclick="goTo('home')">← Back to Portfolio</a>
+    <h1 class="detail-title">patterns of the land</h1>
+    <div class="detail-layout">
+      <div class="detail-text">
+        <p>This collection reflects the lives of Palestinians, from joy and happiness to the wars they have endured, and the sorrow and pain they have suffered. Threads of harmony and struggle are woven together as a visual language for a people's story.</p>
+      </div>
+      <div>
+        <img src="assets/patterns-thumb.jpg" alt="Patterns of the Land cover" style="border-radius:14px; box-shadow:var(--shadow);">
+      </div>
+    </div>
+    <p class="detail-note">Have more sketches or photos from this collection? Send them over and I'll add a full gallery here, just like the Beads project.</p>
+  </section>
+
+  <!-- ===================== BEADS DETAIL ===================== -->
+  <section class="page" id="page-beads">
+    <a class="back-link" onclick="goTo('home')">← Back to Portfolio</a>
+    <h1 class="detail-title">Beads</h1>
+    <img src="assets/beads-shots/cover.jpg" alt="Beads collection cover" style="border-radius:16px; box-shadow:var(--shadow); margin-bottom:40px;">
+
+    <div class="editorial-block">
+      <h4>Concept</h4>
+      <p>This project revolves around the design and production of handmade clothing and accessories using beads as a key element. The concept relies on repurposing beads in a contemporary way, combining handcrafted art with precision craftsmanship to produce unique pieces with a personal touch and a special aesthetic. The project aims to highlight the beauty of small details and transform traditional materials into a contemporary, wearable product that expresses taste and identity.</p>
+    </div>
+
+    <div class="editorial-block">
+      <h4>Research concept</h4>
+      <p>This project also explores art pieces inspired by fashion elements using unconventional materials such as beads, acrylic, and iron. These pieces aren't meant to be worn — they're displayed as works of art that reflect a conceptual vision of form and material, balancing light and heavy, transparent and solid, artisanal and industrial. The experiment reframes "dress" as a means of visual expression, considering the body and identity from a new perspective that goes beyond function to art.</p>
+    </div>
+
+    <div class="simple-gallery" style="margin-bottom:48px;">
+      <img src="assets/beads-shots/mood1.jpg" alt="Beadwork moodboard 1">
+      <img src="assets/beads-shots/mood2.jpg" alt="Beadwork moodboard 2">
+      <img src="assets/beads-shots/mood3.jpg" alt="Beadwork moodboard 3">
+      <img src="assets/beads-shots/mood4.jpg" alt="Beadwork moodboard 4">
+    </div>
+
+    <div class="editorial-block">
+      <h4>Palestinian beads</h4>
+      <p>Beads are an important element of Palestinian folk culture, used for centuries in decoration, rituals, and spiritual protection. Traditionally made from natural materials like glass, stone, shells, and amber — especially in cities like Hebron — they were worked into jewelry and amulets to ward off the evil eye, embroidered into traditional clothing, and used to decorate everyday items. Beadwork was often practiced by women, providing income for many families and carrying symbolic meanings of luck and protection as part of Palestinian craft identity.</p>
+    </div>
+
+    <div class="simple-gallery" style="margin-bottom:48px;">
+      <img src="assets/beads-shots/palestinian1.jpg" alt="Traditional Palestinian beads">
+      <img src="assets/beads-shots/palestinian2.jpg" alt="Palestinian beaded jewellery">
+    </div>
+
+    <div class="editorial-block">
+      <h4>Murano beads, Italy</h4>
+      <p>Murano beads are a symbol of traditional Italian craftsmanship dating back to the 13th century on the island of Murano, near Venice — famous for delicate handcrafted colored glass using techniques like lampworking and millefiori. Today they're recognized as part of Italy's intangible cultural heritage, admired worldwide for combining beauty, precision, and craftsmanship.</p>
+    </div>
+
+    <p class="eyebrow" style="text-align:center;">Sketches</p>
+    <div class="simple-gallery" style="margin-bottom:48px;">
+      <img src="assets/beads-shots/sketch1.jpg" alt="Fashion sketch 1">
+      <img src="assets/beads-shots/sketch2.jpg" alt="Fashion sketch 2">
+      <img src="assets/beads-shots/sketch3.jpg" alt="Fashion sketch 3">
+    </div>
+
+    <p class="eyebrow" style="text-align:center;">Piece 1</p>
+    <div class="simple-gallery" style="margin-bottom:48px;">
+      <img src="assets/beads-shots/piece1-a.jpg" alt="Piece 1, view A">
+      <img src="assets/beads-shots/piece1-b.jpg" alt="Piece 1, view B">
+      <img src="assets/beads-shots/piece1-c.jpg" alt="Piece 1, view C">
+    </div>
+
+    <p class="eyebrow" style="text-align:center;">Piece 2</p>
+    <div class="simple-gallery">
+      <img src="assets/beads-shots/piece2-a.jpg" alt="Piece 2, view A">
+      <img src="assets/beads-shots/piece2-b.jpg" alt="Piece 2, view B">
+    </div>
+  </section>
+
+</div><!-- /.wrap -->
+
+<footer class="site-footer">© Saja Husseini — built with care</footer>
+
+<script src="projects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
